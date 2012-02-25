@@ -1,4 +1,8 @@
-This is the github repository for the OF website.  Please see the overview, here [[OF site readme|https://github.com/openframeworks/ofSite/blob/master/readme.md]].  
+This is the github repository for the OF website.  
+
+Please see the overview / readme, here: 
+
+* [[OF site readme|https://github.com/openframeworks/ofSite/blob/master/readme.md]].  
 
 There's a few pages on this wiki, describing how to work with the ofSite: 
 
