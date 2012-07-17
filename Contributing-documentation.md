@@ -78,7 +78,6 @@ There are some exceptions to pure markdown:
 
        ~~~~
 ```
-     instead of the normal markdown syntax
 
 
 The documents can be edited directly from github: just navigate to the file you want to edit and press edit file. Once you have finished editing, saving will generate a commit, and send a pull request to the main repo to get your changes accepted.
