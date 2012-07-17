@@ -74,9 +74,9 @@ There are some exceptions to pure markdown:
    - do not use headers like `##` inside the descriptions, since those are used to parse the methods and variables
    - to signal code use:
 ```
-       $$code(lang=c++)
+       ~~~~{.cpp}
 
-       $$/code
+       ~~~~
 ```
      instead of the normal markdown syntax
 
