@@ -1,1 +1,1 @@
-Please see the [Contributing to the Documentation] (http://openframeworks.cc/tutorials/10_developers/003_contributing_to_the_documentation/) tutorial for up-to-date instructions.
+Please see the [Contributing to the Documentation](http://openframeworks.cc/learning/08_other/contributing/) tutorial for up-to-date instructions.
